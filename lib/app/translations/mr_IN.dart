@@ -1,0 +1,18 @@
+const Map<String, String> mrIN = {
+  'app_title': 'प्लेमेट',
+  'home_title': 'होम',
+  'location': 'स्थान',
+  'current_location': 'सध्याचे स्थान',
+  'latitude': 'अक्षांश',
+  'longitude': 'रेखांश',
+  'language': 'भाषा',
+  'select_language': 'भाषा निवडा',
+  'english': 'इंग्रजी',
+  'hindi': 'हिंदी',
+  'marathi': 'मराठी',
+  'location_permission_required': 'स्थान परवानगी आवश्यक आहे',
+  'location_services_disabled': 'स्थान सेवा अक्षम आहेत',
+  'getting_location': 'स्थान मिळवत आहे...',
+  'location_error': 'स्थान मिळवण्यात त्रुटी',
+  'change_language': 'भाषा बदला',
+};
